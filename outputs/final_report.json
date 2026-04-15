@@ -1,0 +1,29 @@
+{
+    "issues": [
+        {
+            "type": "security",
+            "description": "Hardcoded password detected",
+            "severity": "high"
+        },
+        {
+            "type": "structure",
+            "description": "No error handling in login",
+            "severity": "medium"
+        },
+        {
+            "type": "testing",
+            "description": "No test cases for login function",
+            "severity": "medium"
+        },
+        {
+            "type": "naming",
+            "description": "Function 'calc' is not descriptive",
+            "severity": "low"
+        },
+        {
+            "type": "documentation",
+            "description": "Missing docstrings for functions",
+            "severity": "low"
+        }
+    ]
+}

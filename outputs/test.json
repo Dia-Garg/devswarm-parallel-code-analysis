@@ -1,0 +1,10 @@
+{
+    "agent": "Testing",
+    "issues": [
+        {
+            "type": "testing",
+            "description": "No test cases for login function",
+            "severity": "medium"
+        }
+    ]
+}

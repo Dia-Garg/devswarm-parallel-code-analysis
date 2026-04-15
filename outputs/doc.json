@@ -1,0 +1,10 @@
+{
+    "agent": "Documentation",
+    "issues": [
+        {
+            "type": "documentation",
+            "description": "Missing docstrings for functions",
+            "severity": "low"
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "agent": "Security",
+    "issues": [
+        {
+            "type": "security",
+            "description": "Hardcoded password detected",
+            "severity": "high"
+        }
+    ]
+}

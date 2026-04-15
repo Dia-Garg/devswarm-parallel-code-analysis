@@ -1,0 +1,15 @@
+{
+    "agent": "Code Quality",
+    "issues": [
+        {
+            "type": "naming",
+            "description": "Function 'calc' is not descriptive",
+            "severity": "low"
+        },
+        {
+            "type": "structure",
+            "description": "No error handling in login",
+            "severity": "medium"
+        }
+    ]
+}
